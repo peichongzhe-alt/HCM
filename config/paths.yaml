@@ -1,0 +1,118 @@
+# Locations of inputs and outputs.
+#
+# Every path in this file is relative:
+#   roots     relative to the repository root
+#   inputs    relative to roots.data
+#   results   relative to roots.results
+#
+# To use other locations without editing this file, set
+#   HCMPROG_DATA / HCMPROG_RESULTS   to move a root, or
+#   HCMPROG_PATHS                    to a private copy of this file (a copy may also hold absolute paths).
+#
+# docs/inputs.md describes the content of every input and how it is obtained.
+
+roots:
+  data: data
+  results: results
+  resources: resources
+
+inputs:
+  reference:
+    ensembl_gtf: reference/Homo_sapiens.GRCh38.98.gtf.gz          # Ensembl release 98
+    ncbi_gene_info: reference/Homo_sapiens.gene_info.gz           # NCBI Gene, Homo sapiens
+    gene_master: reference/gene_master.tsv                        # Ensembl identifier, NCBI chromosome, display symbol
+
+  discovery:                                                      # single-nucleus atlas of 42 hearts
+    cardiomyocyte_counts: discovery/cardiomyocyte_counts.h5ad
+    stromal_counts: discovery/fibroblast_endothelial_counts.h5ad
+    atlas_umap: discovery/atlas_umap.tsv.gz
+    cardiomyocyte_umap: discovery/cardiomyocyte_umap.tsv.gz
+    reference_nuclei: discovery/reference_nuclei.h5ad             # up to 500 nuclei per lineage and donor
+    reference_nuclei_meta: discovery/reference_nuclei.tsv
+    lineage_expression: discovery/donor_lineage_expression.tsv.gz # mean expression per donor and lineage
+    regulon_nuclei: discovery/regulon_nuclei.tsv                  # 500 nuclei per donor of the regulon analysis
+    regulon_activity: discovery/regulon_activity.tsv.gz
+    hotspot_pairs: discovery/hotspot_member_pairs.tsv.gz
+
+  programs:                                                       # output of the per-donor factorisation
+    candidate_programs: programs/candidate_programs.tsv
+    candidate_top_genes: programs/candidate_top50_genes.tsv
+    membership: programs/robust_program_membership.tsv
+    plot_order: programs/robust_program_plot_order.tsv
+    similarity: programs/robust_program_similarity.tsv
+
+  second_cohort:                                                  # myectomy specimens and donor hearts
+    cardiomyocyte_counts: second_cohort/cardiomyocyte_counts.h5ad
+    visium: second_cohort/visium.h5ad
+    visium_spots: second_cohort/visium_spots.tsv.gz               # cell-type abundances of the spots
+
+  tissue:                                                         # bulk RNA sequencing of myocardium
+    myectomy_cohort_1:
+      samples: tissue/myectomy_cohort_1_samples.tsv
+      counts: tissue/myectomy_cohort_1_counts.tsv.gz
+    myectomy_cohort_2:
+      samples: tissue/myectomy_cohort_2_samples.tsv
+      counts: tissue/myectomy_cohort_2_counts.tsv.gz
+    myectomy_cohort_3:
+      samples: tissue/myectomy_cohort_3_samples.tsv
+      counts: tissue/myectomy_cohort_3_counts.tsv.gz
+    end_stage_cohort:
+      samples: tissue/end_stage_cohort_samples.tsv
+      counts: tissue/end_stage_cohort_counts.tsv.gz
+    pressure_overload_cohort:
+      samples: tissue/pressure_overload_cohort_samples.tsv
+      counts: tissue/pressure_overload_cohort_counts.tsv.gz
+
+  perturbation:
+    knockin_two_ages: perturbation/GSE326721_NormCounts.txt.gz
+    knockin_mavacamten: perturbation/GSE326720_ALL.GRCm38_99.rsem.genes.results.csv.gz
+    organoid_mavacamten: perturbation/GSE307013_MAV_RSEM_genes_ExpectedCounts.csv.gz
+    organoid_vehicle_nifedipine: perturbation/GSE270406_NIF_DMSO_RSEM.genes.ExpectedCounts.csv.gz
+    crispr_counts: perturbation/crispr/combined_output.h5ad
+    crispr_guides: perturbation/crispr/all_guides_cache.csv
+
+  spatial_profiling:                                              # digital spatial profiling of cardiomyocyte areas
+    counts: spatial_profiling/InitialDataset.csv
+    areas: spatial_profiling/area_annotation.tsv
+    patient_stage: spatial_profiling/patient_stage.tsv
+
+  genetics:
+    magma_genes: genetics/GCST90435254.genes.out
+    gwas_summary: genetics/GCST90435254.h.tsv.gz
+    clingen_validity: genetics/clingen_gene_validity.csv
+
+  in_silico_deletion:
+    program_summary: in_silico_deletion/program_summary.tsv
+    excess_shift: in_silico_deletion/excess_shift.tsv.gz
+
+  priors:
+    collectri: priors/CollecTRI_regulons.csv
+    progeny: priors/progeny.tsv
+    cistarget_motif_annotation: priors/cistarget/motifs-v10nr_clust-nr.hgnc-m0.001-o0.0.tbl
+    cistarget_rankings_10kb: priors/cistarget/hg38_10kbp_up_10kbp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather
+    cistarget_rankings_500bp: priors/cistarget/hg38_500bp_up_100bp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather
+    nichenet_ligand_target: priors/nichenet/ligand_target_matrix_nsga2r_final.rds
+    nichenet_ligand_receptor: priors/nichenet/lr_network_human_21122021.rds
+    dgidb_interactions: priors/dgidb_interactions.tsv
+
+results:
+  positional: positional                    # chromosomal position of the programs
+  program_axis: program_axis                # structure of the two programs inside donors
+  display_tables: display_tables            # per-nucleus scores and gene tables read by several steps
+  program_tables: program_tables            # atlas, state and recurrence tables
+  trajectory: trajectory                    # manifold, pseudotime, differential abundance
+  disease_shift: disease_shift              # donor pseudobulk and tissue cohorts
+  pressure_overload: pressure_overload
+  load_marker: load_marker
+  perturbation: perturbation                # mouse, organoid and CRISPR series
+  regulation: regulation                    # motifs, curated target sets, pathway footprints
+  communication: communication              # ligand-receptor inference
+  ligand_activity: ligand_activity
+  spatial: spatial                          # spatial transcriptomes and spatial profiling
+  spatial_multiview: spatial_multiview
+  curated_genes: curated_genes              # ClinGen and common-variant gene sets
+  gwas: gwas                                # gene-based association and the FLNC locus
+  member_evidence: member_evidence
+  figures_main: figures/main
+  figures_supplementary: figures/supplementary
+  tables: tables

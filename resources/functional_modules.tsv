@@ -1,0 +1,539 @@
+module	ensembl_id	symbol	reference
+M1_sarcomere_contraction	ENSG00000143632	ACTA1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000159251	ACTC1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000077522	ACTN2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000248746	ACTN3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000175084	DES	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000198947	DMD	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000196091	MYBPC1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000086967	MYBPC2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000134571	MYBPC3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000109063	MYH3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000197616	MYH6	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000133020	MYH8	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000168530	MYL1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000111245	MYL2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000160808	MYL3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000198336	MYL4	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000183091	NEB	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000173991	TCAP	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000136842	TMOD1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000128872	TMOD2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000138594	TMOD3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000163157	TMOD4	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000114854	TNNC1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000101470	TNNC2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000159173	TNNI1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000130598	TNNI2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000129991	TNNI3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000105048	TNNT1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000118194	TNNT2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000130595	TNNT3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000140416	TPM1	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000198467	TPM2	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000143549	TPM3	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000167460	TPM4	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000155657	TTN	Reactome R-HSA-390522: Striated Muscle Contraction
+M1_sarcomere_contraction	ENSG00000026025	VIM	Reactome R-HSA-390522: Striated Muscle Contraction
+M2_calcium_handling	ENSG00000069431	ABCC9	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000168710	AHCYL1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000198363	ASPH	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000163399	ATP1A1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000018625	ATP1A2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000105409	ATP1A3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000132681	ATP1A4	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000143153	ATP1B1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000129244	ATP1B2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000069849	ATP1B3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000196296	ATP2A1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000174437	ATP2A2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000074370	ATP2A3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000070961	ATP2B1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000157087	ATP2B2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000067842	ATP2B3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000058668	ATP2B4	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000198668	CALM1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000070808	CAMK2A	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000058404	CAMK2B	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000145349	CAMK2D	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000148660	CAMK2G	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000143318	CASQ1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000118729	CASQ2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000155962	CLIC2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000104936	DMPK	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000119782	FKBP1B	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000266964	FXYD1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000137731	FXYD2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000089356	FXYD3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000150201	FXYD4	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000137726	FXYD6	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000221946	FXYD7	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000150995	ITPR1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000123104	ITPR2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000096433	ITPR3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000187486	KCNJ11	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000089250	NOS1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000276045	ORAI1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000160991	ORAI2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000198523	PLN	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000072062	PRKACA	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000196218	RYR1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000198626	RYR2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000198838	RYR3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000183023	SLC8A1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000118160	SLC8A2	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000100678	SLC8A3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000170290	SLN	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000075142	SRI	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000167323	STIM1	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000129991	TNNI3	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000186439	TRDN	Reactome R-HSA-5578775: Ion homeostasis
+M2_calcium_handling	ENSG00000144935	TRPC1	Reactome R-HSA-5578775: Ion homeostasis
+M3_fetal_genes	ENSG00000143632	ACTA1	fixed list of marker genes
+M3_fetal_genes	ENSG00000175206	NPPA	fixed list of marker genes
+M3_fetal_genes	ENSG00000120937	NPPB	fixed list of marker genes
+M4_mechanosensing	ENSG00000148677	ANKRD1	fixed list of marker genes
+M4_mechanosensing	ENSG00000115641	FHL2	fixed list of marker genes
+M4_mechanosensing	ENSG00000163092	XIRP2	fixed list of marker genes
+M5_fatty_acid_oxidation	ENSG00000167315	ACAA2	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000111271	ACAD10	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000240303	ACAD11	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000115361	ACADL	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000117054	ACADM	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000122971	ACADS	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000072778	ACADVL	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000230124	ACBD6	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000176244	ACBD7	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000184227	ACOT1	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000162390	ACOT11	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000172497	ACOT12	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000112304	ACOT13	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000119673	ACOT2	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000097021	ACOT7	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000123130	ACOT9	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000167107	ACSF2	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000005187	ACSM3	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000173124	ACSM6	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000155368	DBI	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000104325	DECR1	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000127884	ECHS1	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000167969	ECI1	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000138796	HADH	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000084754	HADHA	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000138029	HADHB	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000100294	MCAT	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000124370	MCEE	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000116353	MECR	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000151611	MMAA	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000146085	MMUT	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000004779	NDUFAB1	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000175198	PCCA	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000114054	PCCB	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000141179	PCTP	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000159445	THEM4	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M5_fatty_acid_oxidation	ENSG00000196407	THEM5	Reactome R-HSA-77289: Mitochondrial Fatty Acid Beta-Oxidation
+M6_glycolysis	ENSG00000094914	AAAS	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000159322	ADPGK	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000149925	ALDOA	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000136872	ALDOB	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000109107	ALDOC	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000172331	BPGM	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000074800	ENO1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000111674	ENO2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000108515	ENO3	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000188316	ENO4	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000111640	GAPDH	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000105679	GAPDHS	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000106633	GCK	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000084734	GCKR	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000113552	GNPDA1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000163281	GNPDA2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000105220	GPI	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000156515	HK1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000159399	HK2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000160883	HK3	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000156510	HKDC1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000058804	NDC1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000111581	NUP107	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000069248	NUP133	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000124789	NUP153	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000113569	NUP155	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000030066	NUP160	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000095319	NUP188	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000155561	NUP205	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000132182	NUP210	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000126883	NUP214	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000163002	NUP35	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000075188	NUP37	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000136243	NUP42	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000120253	NUP43	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000093000	NUP50	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000138750	NUP54	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000139496	NUP58	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000213024	NUP62	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000125450	NUP85	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000108559	NUP88	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000102900	NUP93	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000110713	NUP98	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000158571	PFKFB1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000123836	PFKFB2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000170525	PFKFB3	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000114268	PFKFB4	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000141959	PFKL	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000152556	PFKM	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000067057	PFKP	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000171314	PGAM1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000164708	PGAM2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000102144	PGK1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000170950	PGK2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000165434	PGM2L1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000143627	PKLR	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000067225	PKM	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000196313	POM121	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000272391	POM121C	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000113575	PPP2CA	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000104695	PPP2CB	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000105568	PPP2R1A	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000137713	PPP2R1B	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000112640	PPP2R5D	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000072062	PRKACA	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000142875	PRKACB	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000165059	PRKACG	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000101146	RAE1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000153201	RANBP2	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000157020	SEC13	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000085415	SEH1L	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000111669	TPI1	Reactome R-HSA-70171: Glycolysis
+M6_glycolysis	ENSG00000047410	TPR	Reactome R-HSA-70171: Glycolysis
+M7_oxidative_phosphorylation	ENSG00000177646	ACAD9	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000152234	ATP5F1A	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000110955	ATP5F1B	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000165629	ATP5F1C	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000099624	ATP5F1D	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000124172	ATP5F1E	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000159199	ATP5MC1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000135390	ATP5MC2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000154518	ATP5MC3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000169020	ATP5ME	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000241468	ATP5MF	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000167283	ATP5MG	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000116459	ATP5PB	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000167863	ATP5PD	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000154723	ATP5PF	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000241837	ATP5PO	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000106603	COA1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000135469	COQ10A	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000115520	COQ10B	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000166260	COX11	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000178449	COX14	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000133983	COX16	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000163626	COX18	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000240230	COX19	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000203667	COX20	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000131143	COX4I1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000178741	COX5A	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000135940	COX5B	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000111775	COX6A1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000126267	COX6B1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000164919	COX6C	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000115944	COX7A2L	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000131174	COX7B	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000127184	COX7C	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000176340	COX8A	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000179091	CYC1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000172115	CYCS	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000125375	DMAC2L	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000130159	ECSIT	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000140374	ETFA	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000105379	ETFB	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000171503	ETFDH	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000120053	GOT1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000125166	GOT2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000138095	LRPPRC	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000014641	MDH1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000146701	MDH2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198899	MT-ATP6	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000228253	MT-ATP8	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198804	MT-CO1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198712	MT-CO2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198938	MT-CO3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198727	MT-CYB	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198888	MT-ND1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198763	MT-ND2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198840	MT-ND3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198886	MT-ND4	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198786	MT-ND5	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000198695	MT-ND6	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000125356	NDUFA1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000130414	NDUFA10	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000174886	NDUFA11	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000184752	NDUFA12	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000186010	NDUFA13	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000131495	NDUFA2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000170906	NDUFA3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000189043	NDUFA4	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000128609	NDUFA5	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000184983	NDUFA6	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000267855	NDUFA7	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000119421	NDUFA8	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000139180	NDUFA9	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000004779	NDUFAB1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000137806	NDUFAF1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000164182	NDUFAF2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000178057	NDUFAF3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000123545	NDUFAF4	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000101247	NDUFAF5	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000156170	NDUFAF6	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000003509	NDUFAF7	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000183648	NDUFB1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000140990	NDUFB10	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000147123	NDUFB11	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000090266	NDUFB2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000119013	NDUFB3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000065518	NDUFB4	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000136521	NDUFB5	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000165264	NDUFB6	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000099795	NDUFB7	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000166136	NDUFB8	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000147684	NDUFB9	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000109390	NDUFC1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000151366	NDUFC2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000023228	NDUFS1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000158864	NDUFS2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000213619	NDUFS3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000164258	NDUFS4	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000168653	NDUFS5	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000145494	NDUFS6	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000115286	NDUFS7	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000110717	NDUFS8	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000167792	NDUFV1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000178127	NDUFV2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000160194	NDUFV3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000151413	NUBPL	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000162877	PM20D1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000133028	SCO1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000284194	SCO2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000073578	SDHA	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000117118	SDHB	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000143252	SDHC	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000204370	SDHD	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000108528	SLC25A11	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000115840	SLC25A12	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000004864	SLC25A13	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000102078	SLC25A14	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000182902	SLC25A18	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000177542	SLC25A22	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000153291	SLC25A27	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000148290	SURF1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000136463	TACO1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000113845	TIMMDC1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000171204	TMEM126B	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000184857	TMEM186	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000126602	TRAP1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000109424	UCP1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000175567	UCP2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000175564	UCP3	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000184076	UQCR10	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000127540	UQCR11	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000156467	UQCRB	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000010256	UQCRC1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000140740	UQCRC2	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000169021	UQCRFS1	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000173660	UQCRH	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M7_oxidative_phosphorylation	ENSG00000164405	UQCRQ	Reactome R-HSA-163200: Respiratory electron transport, ATP synthesis by chemiosmotic coupling, and heat production by uncoupling proteins.
+M8_mitochondrial_biogenesis	ENSG00000131069	ACSS2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000023330	ALAS1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000184831	APOO	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000155008	APOOL	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000115966	ATF2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000152234	ATP5F1A	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000110955	ATP5F1B	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000165629	ATP5F1C	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000099624	ATP5F1D	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000124172	ATP5F1E	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000159199	ATP5MC1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000135390	ATP5MC2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000154518	ATP5MC3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000169020	ATP5ME	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000241468	ATP5MF	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000167283	ATP5MG	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000156411	ATP5MJ	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000173915	ATP5MK	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000116459	ATP5PB	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000167863	ATP5PD	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000154723	ATP5PF	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000241837	ATP5PO	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000198668	CALM1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000152495	CAMK4	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000142453	CARM1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000106554	CHCHD3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000159685	CHCHD6	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000177200	CHD9	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000118260	CREB1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000005339	CREBBP	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000105662	CRTC1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000160741	CRTC2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000140577	CRTC3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000172115	CYCS	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000125375	DMAC2L	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000007923	DNAJC11	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000173153	ESRRA	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000154727	GABPA	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000104064	GABPB1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000148672	GLUD1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000182890	GLUD2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000172534	HCFC1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000171720	HDAC3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000130589	HELZ2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000113013	HSPA9	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000182054	IDH2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000132305	IMMT	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000185386	MAPK11	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000188130	MAPK12	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000112062	MAPK14	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000125686	MED1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000081189	MEF2C	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000116604	MEF2D	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000173436	MICOS10	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000174917	MICOS13	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000198899	MT-ATP6	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000228253	MT-ATP8	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000127989	MTERF1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000173171	MTX1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000128654	MTX2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000084676	NCOA1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000140396	NCOA2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000198646	NCOA6	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000141027	NCOR1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000126368	NR1D1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000106459	NRF1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000187642	PERM1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000256525	POLG2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000099821	POLRMT	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000186951	PPARA	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000109819	PPARGC1A	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000155846	PPARGC1B	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000148840	PPRC1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000162409	PRKAA2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000111725	PRKAB1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000131791	PRKAB2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000181929	PRKAG1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000106617	PRKAG2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000115592	PRKAG3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000186350	RXRA	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000100347	SAMM50	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000142082	SIRT3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000089163	SIRT4	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000124523	SIRT5	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000082014	SMARCD3	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000112096	SOD2	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000106028	SSBP1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000101849	TBL1X	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000177565	TBL1XR1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000108064	TFAM	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000029639	TFB1M	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000162851	TFB2M	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000137574	TGS1	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000178307	TMEM11	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M8_mitochondrial_biogenesis	ENSG00000107815	TWNK	Reactome R-HSA-1592230: Mitochondrial biogenesis
+M9_proteostasis	ENSG00000094914	AAAS	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000204673	AKT1S1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000149311	ATM	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000175054	ATR	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000107262	BAG1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000112208	BAG2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000151929	BAG3	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000156735	BAG4	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000166170	BAG5	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000070808	CAMK2A	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000058404	CAMK2B	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000145349	CAMK2D	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000148660	CAMK2G	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000158941	CCAR2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000197565	COL4A6	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000005339	CREBBP	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000109846	CRYAB	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000196431	CRYBA4	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000160570	DEDD2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000132002	DNAJB1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000105993	DNAJB6	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000105821	DNAJC2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000168259	DNAJC7	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000156508	EEF1A1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000100393	EP300	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000004478	FKBP4	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000104499	GML	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000082701	GSK3B	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000094631	HDAC6	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000149196	HIKESHI	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000230989	HSBP1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000185122	HSF1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000080824	HSP90AA1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000096384	HSP90AB1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000165868	HSPA12A	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000132622	HSPA12B	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000155304	HSPA13	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000187522	HSPA14	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000204389	HSPA1A	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000204388	HSPA1B	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000204390	HSPA1L	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000126803	HSPA2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000170606	HSPA4	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000164070	HSPA4L	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000044574	HSPA5	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000173110	HSPA6	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000109971	HSPA8	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000113013	HSPA9	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000106211	HSPB1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000170276	HSPB2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000152137	HSPB8	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000120694	HSPH1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000100030	MAPK1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000102882	MAPK3	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000162889	MAPKAPK2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000167965	MLST8	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000112110	MRPL18	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000198793	MTOR	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000058804	NDC1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000111581	NUP107	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000069248	NUP133	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000124789	NUP153	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000113569	NUP155	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000030066	NUP160	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000095319	NUP188	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000155561	NUP205	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000132182	NUP210	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000126883	NUP214	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000163002	NUP35	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000075188	NUP37	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000136243	NUP42	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000120253	NUP43	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000093000	NUP50	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000138750	NUP54	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000139496	NUP58	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000213024	NUP62	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000125450	NUP85	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000108559	NUP88	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000102900	NUP93	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000110713	NUP98	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000196313	POM121	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000272391	POM121C	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000110958	PTGES3	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000101146	RAE1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000153201	RANBP2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000107018	RLN1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000132383	RPA1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000117748	RPA2	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000106399	RPA3	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000187051	RPS19BP1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000141564	RPTOR	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000157020	SEC13	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000085415	SEH1L	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000149257	SERPINH1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000096717	SIRT1	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000100380	ST13	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000146072	TNFRSF21	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000047410	TPR	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000170315	UBB	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000165280	VCP	Reactome R-HSA-3371556: Cellular response to heat stress
+M9_proteostasis	ENSG00000108953	YWHAE	Reactome R-HSA-3371556: Cellular response to heat stress

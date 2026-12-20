@@ -1,0 +1,20 @@
+# Python packages of the analysis (Python 3.10 or later). The versions used for the paper are listed in
+# docs/environment.md.
+numpy
+pandas
+scipy
+pyyaml
+anndata
+scikit-learn
+statsmodels
+openpyxl
+# manifold and pseudotime inputs (analysis/03_trajectory)
+scanpy
+harmonypy
+igraph
+leidenalg
+umap-learn
+phate
+# regulators (analysis/06_regulation)
+decoupler>=2
+pyarrow

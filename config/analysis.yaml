@@ -1,0 +1,334 @@
+# Parameters of the analysis. Step scripts read them with hcmprog.config.param("section.key") in Python and
+# param("section.key") in R; nothing below is repeated in the code.
+
+seed: 20261214                      # subsampling of nuclei, random gene sets, permutations
+
+# ---- within-donor expression residuals and program scores (Methods, equations 1 to 3) ----------------------------
+scoring:
+  max_nuclei_per_donor: 6000        # larger donors are subsampled at random
+  min_detection: 0.10               # a gene is used in a donor if detected in this fraction of its nuclei
+  min_detection_single_gene: 0.05   # threshold where single genes are followed
+  min_members: 10                   # a program is scored in a donor if this many members pass
+  min_nuclei:                       # a donor is analysed with at least this many cardiomyocyte nuclei
+    discovery: 300
+    liu: 200
+
+cohorts:                            # single-nucleus cohorts analysed inside donors; the key prefixes the output files
+  discovery:                        # atlas of 42 hearts
+    counts: discovery.cardiomyocyte_counts
+    state_column: state_primary
+  liu:                              # second cohort, myectomy specimens and donor hearts
+    counts: second_cohort.cardiomyocyte_counts
+    state_column: state
+
+states:                             # labels of the cardiomyocyte state annotation
+  main: vCM1
+  stressed: vCM3_stressed
+  unassigned: Unknown
+  min_nuclei_per_state: 30          # a donor enters a comparison of states with this many nuclei in each
+
+groups:                             # donor groups, reference first
+  reference: NF
+  disease: [HCM, DCM]
+
+# ---- numbers of matched random gene sets (B of equation 4) -------------------------------------------------------
+null_sets:
+  covariation: 200
+  donor_effect: 1000
+  spatial_profiling: 1000
+  perturbation: 2000
+  motifs: 300
+  spatial: 300
+  crispr: 300
+  ligand_activity: 200
+  curated_overlap: 10000
+  display_score: 50
+  regulator_calibration: 10
+
+# ---- 01 chromosomal position -------------------------------------------------------------------------------------
+positional:
+  top_genes: 50                     # genes per candidate program
+  report_genes_one_chromosome: 20   # candidates with this many genes on one chromosome are counted in the text
+  min_genes_one_chromosome: 12      # a candidate is positional from this many genes on one chromosome ...
+  gene_dense_chromosomes: ["1", "17", "19", "22"]
+  min_genes_gene_dense: 26          # ... or from this many genes on the gene-dense chromosomes
+  recluster:                        # recurrent-program rules of Gavish et al. 2023
+    min_overlap_within_donor: 35    # shared genes with a candidate of another rank in the same donor
+    min_overlap_between_donors: 10  # shared genes with a candidate of another donor
+    max_overlap_retained: 10        # redundancy allowed between retained candidates of one donor
+    min_overlap_cluster: 10         # shared genes needed to join a cluster
+    min_partners: 5                 # a cluster is founded by a candidate with more partners than this
+  arm_min_genes: 30                 # an arm is scored in a donor with this many genes
+  covariation_min_members: 10
+  reference_program: MP_2           # positional program compared with random sets of its chromosome
+  reference_chromosome: "4"
+
+# ---- 02 structure of the two programs ----------------------------------------------------------------------------
+axis:
+  min_listed_members: 5             # the score of the published markers among the members needs this many genes
+  min_nuclei_per_marker_group: 20   # nuclei with and without a marker transcript, each
+  min_donors: 3                     # a gene is reported if present in this many donors ...
+  min_donor_fraction: 0.5           # ... and in this fraction of the donors
+  marker_panel: [NPPA, NPPB, MYH7, MYH6, ACTA1, TNNT1, MYL4, MYL7, ANKRD1, XIRP2, FHL1, NRAP, DES, CRYAB, HSPB1,
+                 ATP2A2, RYR2, PLN, SLC8A1, PPARGC1A, PDK4, CPT1B, CORIN, FGF12, KCNMB2, FOS, JUN, EGR1, TTN, MYBPC3]
+
+gradient:
+  min_members: 5                    # members needed for each score that orders the nuclei
+  min_donors: 3                     # a gene is reported if it could be followed in this many donors
+  n_associated_genes: 40            # non-program genes most associated with either score that are followed as well
+  quality_covariates: [exon_prop, cellranger_percent_mito, ambient_score_cb, cellranger_doublet_scores]
+  technical_programs: [MP_8, MP_6]  # abundant cytoplasmic transcripts; endothelial and fibroblast transcripts
+  marker_panel: [NPPA, NPPB, MYH7, MYH6, ACTA1, TNNT1, MYL4, MYL7, DES, CRYAB, ATP2A2, RYR2, PLN, SLC8A1, PPARGC1A,
+                 PDK4, TTN, MYBPC3, SRF, MRTFA, MRTFB, MYOCD, TBX5, HEY2, GATA4, MEF2A, MEF2C, NKX2-5]
+
+atlas:
+  sample_size: 60000                # nuclei of the atlas shown in the embedding, in natural proportions ...
+  min_per_lineage: 400              # ... with at least this many nuclei of a rare lineage
+  unassigned_labels: ["Unknown", "Unassigned", "Doublet", "nan"]
+  min_nuclei_per_lineage: 30        # pseudobulk profiles of a donor need this many nuclei
+
+marker_positive:
+  flagged_genes: [NPPB, NPPA, CORIN, ANKRD1, FGF12]
+  tested_genes: [NPPB, NPPA, CORIN] # nuclei with against nuclei without a transcript, per donor
+  sampled_genes: [NPPB, CORIN]      # markers whose nuclei are sampled for display
+  min_nuclei: 20
+  sample_size: 15000
+
+shift_decomposition:
+  max_nuclei_per_donor: 1500
+  n_bootstrap: 2000
+
+hotspot:                            # rows of the Hotspot pair table that are used
+  setting: single_state
+  model: danb
+
+program_plane:
+  sample_size: 25000                # main-state nuclei per donor group
+
+go_enrichment:
+  p_cutoff: 0.05
+  q_cutoff: 0.2
+  min_term_size: 10
+  max_term_size: 500
+
+# ---- 03 manifold, pseudotime, differential abundance -------------------------------------------------------------
+trajectory:
+  max_nuclei_per_donor: 1200
+  min_detection: 0.01               # genes that can become features of the manifold
+  n_variable_genes: 3000
+  n_components: 30                  # principal components integrated over donors
+  harmony_max_iterations: 20
+  n_components_in_table: 20
+  marker_genes: [NPPA, NPPB, MYH6, MYH7]      # expression kept in the manifold table
+  natriuretic_genes: [NPPA, NPPB]             # their mean defines the two ends of the path
+  n_neighbours: 30
+  umap_min_dist: 0.3
+  n_diffusion_components: 10
+  leiden_resolution: 0.5
+  further_resolutions: {leiden_r08: 0.8, leiden_r10: 1.0, leiden_r15: 1.5}
+  phate: {knn: 15, n_components_used: 20, n_jobs: 8}
+  tradeseq_nuclei_per_donor: 240    # subsample balanced over donors for the generalised additive models
+  panel_min_detection: 0.02
+  panel_n_variable_genes: 4000
+  panel_regulators: [SRF, MRTFA, MRTFB, MYOCD, TEAD1, YAP1, WWTR1, NFATC1, NFATC2, NFATC3, NFATC4, MEF2A, MEF2C,
+                     MEF2D, GATA4, TBX5, NKX2-5, HEY2, HAND2, FOSL2, JUNB, ATF3, EGR1, KLF6, HSF2, RARA, NR3C1,
+                     TGFB1, TGFB2, TGFB3, CCN2, POSTN]
+  lineage:
+    cluster_column: leiden_r10      # clusters at resolution 1.0
+    n_components: 10
+    max_unassigned_share: 0.15      # clusters with a larger share of unassigned nuclei are not used
+    max_library_fold_below_median: 1.5
+    approx_points: 150
+    min_curve_weight: 0.5           # a nucleus belongs to the main lineage above this weight
+  tradeseq:
+    n_knots: 6
+    min_fold_change: 1.25           # association with pseudotime is tested against this fold change
+    workers: 14
+    n_points: 100                   # points of the fitted curves
+    max_q: 0.01                     # associated genes
+    n_cascade_genes: 600
+    n_modules: 6
+  conditions:                       # one smoother per donor group
+    n_knots: 5
+    workers: 6
+    n_points: 60
+    n_cascade_genes: 150
+    genes: [NPPA, NPPB, MYH6, MYH7, SRF, MRTFA, MRTFB, MYOCD, TEAD1, NFATC2, NFATC3, MEF2A, MEF2C, GATA4, TBX5, HEY2,
+            FOSL2, JUNB, ATF3, EGR1, KLF6, TGFB2, CCN2, ERBB4, DAG1, ADGRL2, ADGRL3]
+  abundance:                        # differential abundance of neighbourhoods
+    k: 30
+    n_components: 20
+    sampled_fraction: 0.05          # nuclei sampled as initial neighbourhood centres
+  trends:                           # donor-level trends along pseudotime
+    n_bins: 20
+    min_detection: 0.02
+    min_nuclei_per_donor: 200
+    min_nuclei_per_bin: 10
+    min_nuclei_per_fifth: 15
+    min_donors: 10
+    min_donors_per_bin: 3
+    n_genes_per_direction: 4        # genes outside the programs shown per direction
+    shown_min_detection: 0.10
+    regulon_min_nuclei: 100
+
+# ---- 04 disease shift: donor pseudobulk and tissue cohorts -------------------------------------------------------
+tissue:
+  cohorts:                          # cohorts of the pooled estimate, in this order
+    - {key: myectomy_cohort_1, label: "myectomy cohort 1"}
+    - {key: myectomy_cohort_2, label: "myectomy cohort 2"}
+    - {key: myectomy_cohort_3, label: "myectomy cohort 3"}
+    - {key: end_stage_cohort, label: "end-stage cohort"}
+  pressure_overload_cohort: pressure_overload_cohort
+  min_set_size: 8                   # a gene set is tested if this many of its genes pass the expression filter
+
+within_state:
+  strata:                           # nuclei of a donor that enter a profile; gene_tables: keep gene-level results
+    - {name: all, state: null, min_nuclei: 200, gene_tables: true}
+    - {name: vCM1, state: vCM1, min_nuclei: 200, gene_tables: true}
+    - {name: stressed, state: vCM3_stressed, min_nuclei: 30, gene_tables: false}
+  gene_sets: [MP_5, MP5_listed, MP5_other, MP_4, MP_3, MP_7, MP_8, MP_2, MP_1]
+  min_detection: 0.05               # mean detection rate over donors
+  min_genes: 8
+  min_donors_per_group: 3
+
+load_marker:
+  genes: {NPPB: ENSG00000120937, NPPA: ENSG00000175206}
+
+# ---- 05 perturbation series --------------------------------------------------------------------------------------
+perturbation:
+  min_mean_level: 1                 # a gene is tested if its mean CPM (or normalised count) reaches this in a group
+  tmm_filter: {min_cpm: 1, min_samples: 3}   # genes used to compute the TMM factors of a series
+  series:
+    knockin_two_ages: {accession: GSE326721, ages_weeks: [18, 3]}
+    knockin_mavacamten: {accession: GSE326720}
+    organoid: {accession: GSE307013_GSE270406}
+  gene_sets: [MP_5, MP5_listed, MP5_other, MP_4, MP_3, MP_8, MP_7, MP_6, MP_2, MP_1]
+  contraction_module: M1_sarcomere_contraction   # also tested without program genes
+  min_measured: 8                   # a gene set is tested in a contrast with this many measured members
+
+crispr:                             # in vivo CRISPR perturbation of mouse cardiomyocytes
+  max_guides: 8                     # nuclei with one to this many guides are analysed
+  min_nuclei: 15                    # a target or class is tested with this many guide-carrying nuclei
+  min_detection: 0.05
+  n_permutations: 2000
+  scored_sets: [MP_5, MP5_other, MP5_listed, MP_4, MP_8]
+  target_classes:                   # guide targets as written in the guide table
+    "sarcomere genes": [Mybpc3, Myh6, Myh7, TNNT2, Tnnt2, Tnni3, Myl2, Myl3, Tpm1, Actc1, Ttn, Tnnc1]
+    "Z-disc and cytoskeletal cardiomyopathy genes": [FLNC, Flnc, DES, Des, Csrp3, Bag3, Nexn, Actn2, Ldb3, Myoz2,
+                                                     Vcl, Lmna, Rbm20, Pln, Dsp, Jph2, Alpk3, Mypn]
+    "cardiac transcription factors": [Tbx5, Hey2, Gata4, Myocd, Foxp1, Nkx2-5, Mef2a, Mef2c, Srf, Tbx20, Hand2]
+    "non-targeting and safe-harbour guides": [Safe, Control]
+
+# ---- 06 regulators -----------------------------------------------------------------------------------------------
+motifs:
+  auc_fraction: 0.05                # share of the ranked genes over which the recovery curve is integrated
+  n_top_motifs: 40                  # motifs reported per gene set and region
+  min_genes: 8
+  n_associated_genes: 100           # non-program genes most associated with a score, tested as extended sets
+  gene_sets: [MP_5, MP5_other, MP5_listed, MP_4, MP_3, MP_8, MP_7]
+  regions:                          # label of the region -> ranking database
+    "10 kb around the TSS": priors.cistarget_rankings_10kb
+    "500 bp upstream to 100 bp downstream": priors.cistarget_rankings_500bp
+
+target_activity:
+  min_targets: 5                    # targets a source needs among the measured genes
+  min_donor_coverage: 0.8           # a gene enters the donor matrix if present in this fraction of the donors
+  min_donors: 10                    # a source is tested across donors with this many donors
+
+# ---- 07 communication --------------------------------------------------------------------------------------------
+communication:
+  min_nuclei_per_group: 30          # a cell group enters a model with this many nuclei
+  n_permutations: 100               # label permutations of the communication probabilities
+  workers: 10                       # donors modelled in parallel
+  pooled_groups: [HCM, NF]          # disease groups with a pooled model (display only)
+  pooled_seed_offset: 100
+  min_donors_present: 8             # a pair or pathway is tested if detected in this many donors
+  min_nonzero_differences: 6        # the signed-rank test needs this many donors with a difference
+  min_donors_per_group: 3
+
+ligand_activity:
+  min_nuclei: 30                    # a sending lineage (and the receiver) needs this many nuclei in a donor
+  min_detection: 0.10
+  min_set_size: 12                  # members of a gene set among the background genes of a donor
+  min_pool: 8                       # candidate genes per member when random sets are drawn
+
+# ---- 08 spatial transcriptomes -----------------------------------------------------------------------------------
+spatial:
+  excluded_expression_groups: [CM_low, CM_mid, CM_high]   # rows of the lineage expression table that are not lineages
+  stromal_lineages: [FB, EC, Myeloid, PC, SMC]
+  min_cardiomyocyte_ratio: 2.0      # cardiomyocyte over highest stromal expression of a cardiomyocyte-restricted gene
+  min_detection: 0.05               # in cardiomyocytes of the atlas, and in the spots of a section
+  min_cardiomyocyte_share: 0.3      # a myocardial spot has at least this share of cardiomyocytes
+  min_genes: 5                      # a program is scored in a section with this many detected restricted members
+  rich_quantile: 0.9                # fibroblast-rich spots: top tenth of fibroblast abundance in a section
+  neighbourhood_lineages: [FB, EC, Myeloid, Mural]
+  max_distance: 6                   # spot spacings; larger distances are pooled
+  min_spots_per_distance: 10
+  patient_summary_scores: [MP5, MP5_other, MP5_listed]
+  near_distance: 1.0                # gene-level gradient: spots at most this far from a fibroblast-rich spot ...
+  far_distance: 4.0                 # ... against spots at least this far
+  min_sections_gene_level: 4
+  niche_lineages: [CM, FB, EC, Myeloid, PC, SMC, Lymphoid, Adipocyte, Neural]
+  n_score_bins: 20
+  min_neighbours: 4                 # a spot enters the niche analysis with this many neighbouring spots
+  min_sections_niche: 6
+
+spatial_profiling:
+  gene_sets: [MP_5, MP5_other, MP5_listed, MP_4, MP_8, MP_3]
+  min_genes: 8
+
+multiview:
+  targets: [MP5, MP5_other]         # columns of the spot table
+  excluded_predictors: [abundance_CM, abundance_Other]
+  min_cardiomyocyte_share: 0.1
+  min_spots: 25
+  neighbourhood_radius: 5           # array units
+
+# ---- 09 genetics -------------------------------------------------------------------------------------------------
+curated_genes:
+  cardiomyopathy_pattern: "cardiomyopath|cardiac and skeletal myopathy"   # in the disease name of a ClinGen row
+  strong_classifications: [Definitive, Strong]
+  myopathy_panel: "Congenital Myopathies"                                 # expert panel of the skeletal myopathy set
+  min_detection: 0.05               # expressed genes of the hypergeometric reference
+  n_associated_genes: 100
+  programs: [MP_5, MP5_other, MP5_listed, MP_4, MP_8, MP_1, MP_3, MP_7, MP_6, MP_2]
+
+gwas:
+  locus:                            # locus shown variant by variant (GRCh38)
+    gene: FLNC
+    chromosome: "7"
+    start: 128830377
+    end: 128859274
+    flank: 500000
+
+# ---- 10 synthesis ------------------------------------------------------------------------------------------------
+member_evidence:                    # thresholds of the lines of evidence per member
+  min_fraction_donors: 0.9          # donors in which the member co-varies with its program
+  max_fdr: 0.05
+  min_concordant_cohorts: 3         # tissue cohorts with a change in the direction of the program
+  min_abs_t: 2                      # moderated t in the perturbation series
+
+display:
+  spot_genes: [ANKRD1, XIRP2, NRAP, NPPB, NPPA, ACTA1, MYL2, FLNC, FHL1, MYH7, TNNT2, CORIN, FGF12, COL1A1, COL3A1,
+               POSTN, DCN, TGFB1, TGFB2, TGFB3, CCN2, ACTA2, MYH11, RGS5, PECAM1, VWF, PTPRC, CD68]
+
+# ---- tables ------------------------------------------------------------------------------------------------------
+table1:
+  min_lines_stress: 5               # lines of evidence a member of the mechano-stress program needs to be listed
+  min_lines_homeostatic: 4
+  min_patients_deletion: 5          # patients in which the in silico deletion of a member is evaluable
+
+supplementary_tables:
+  genome_wide_p: 5.0e-8             # variants of the locus listed variant by variant
+  n_top_motifs: 10                  # motifs listed per gene set and region
+
+source_data:
+  max_rows_per_sheet: 200000        # larger panels are written as compressed text next to the workbook
+
+# ---- figures -----------------------------------------------------------------------------------------------------
+figures:
+  font: Arial
+  base_size_pt: 7
+  page_width_mm: 180
+  max_page_height_mm: 240
+  dpi: 600

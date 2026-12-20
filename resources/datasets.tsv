@@ -1,0 +1,17 @@
+register_id	cohort_key	use_in_this_study	accession	repository	paper_doi	first_author_year	species	modality
+		discovery atlas (single-nucleus RNA sequencing, left ventricle)	SCP1303	Single Cell Portal	10.1038/s41586-022-04817-8	Chaffin 2022	Homo sapiens	snRNA-seq
+HCM_D003		second single-nucleus cohort and spatial transcriptomes (myectomy); held-out patients for in silico deletion	figshare:19960811	figshare	10.1038/s41421-022-00490-3	Liu 2023	Homo sapiens	snRNA-seq
+HCM_D001		single-nucleus series, held-out patients for in silico deletion	GSE174691	GEO	10.1038/s41598-022-08561-x	Larson 2022	Homo sapiens(9)	snRNA-seq
+HCM_D002		single-nucleus series, held-out patients for in silico deletion	GSE181764	GEO	10.26502/fccm.92920277	Codden 2022	Homo sapiens(9)	snRNA-seq
+HCM_D179	end_stage_cohort	myocardium, end-stage cohort	GSE141910	GEO	10.1038/s44161-022-00117-6	Flam 2022	Homo sapiens(366)	bulk RNA-seq
+HCM_D180	myectomy_cohort_1	myocardium, myectomy cohort 1	GSE249925	GEO	10.1016/j.yjmcc.2024.09.005	Garmany 2024	Homo sapiens(120)	bulk RNA-seq
+HCM_D184	myectomy_cohort_2	myocardium, myectomy cohort 2	GSE180313	GEO	10.1161/circulationaha.121.053575	Ranjbarvaziri 2021	Homo sapiens(20)	bulk RNA-seq
+HCM_D182	myectomy_cohort_3	myocardium, myectomy cohort 3	GSE130036	GEO	10.1038/s41597-019-0094-6	Liu 2019	Homo sapiens(37)	bulk RNA-seq (stranded, including lncRNA)
+HCM_D185	pressure_overload_cohort	myocardium of donors, aortic stenosis and MYBPC3-variant cardiomyopathy	GSE230585	GEO			Homo sapiens(16)	bulk RNA-seq
+HCM_D153		knock-in and wild-type mice, 3 and 18 weeks	GSE326721	GEO	10.1101/2024.03.22.584986	Sen-Martín 2024	Mus musculus(16)	bulk RNA-seq
+HCM_D277		24-week mouse cohort with mavacamten	GSE326720	GEO	10.1101/2024.03.22.584986	Sen-Martín 2024	Mus musculus(13)	bulk RNA-seq (drug treatment)
+HCM_D279		human cardiac organoids, mavacamten	GSE307013	GEO	10.1101/2025.08.19.671044	Devilée 2025	Homo sapiens(5)	bulk RNA-seq (drug treatment)
+HCM_D282		in vivo CRISPR perturbation of mouse cardiomyocytes	zenodo:20495835	Zenodo		Kuznetsov 2026 (Zenodo record)	Mus musculus	in vivo Perturb-seq (snRNA-seq, compressed perturbation)
+HCM_D227		genome-wide association study, summary statistics	GCST90435254	GWAS Catalog	10.1038/s41588-025-02087-4	Tadros 2025	Homo sapiens	GWAS summary statistics
+HCM_D018		digital spatial profiling of cardiomyocyte areas (additional analysis)	GSE271676	GEO	10.1093/eurheartj/ehaf272	Lee 2025	Homo sapiens(178)	spatial transcriptomics (GeoMx WTA, areas segmented by troponin, vimentin and CD31)
+		human cardiac organoids, vehicle and nifedipine (same experiment as the mavacamten samples)	GSE270406	GEO	10.1038/s41536-025-00389-z	Devilée 2025	Homo sapiens	bulk RNA-seq
